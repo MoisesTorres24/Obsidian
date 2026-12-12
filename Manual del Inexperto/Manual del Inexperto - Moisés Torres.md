@@ -3447,111 +3447,169 @@ Sí, es técnicamente posible porque el producto destino existe y no rompe la ll
 
 ![](assets/Pasted%20image%2020261204150732.png)
 #### 36. Recupera todas las órdenes que tienen tofu. ¿Qué otros productos se compraron junto con el tofu? ¿Cuál es él o los productos más vendidos con tofu?
+![](assets/Pasted%20image%2020261210202626.png)
+
+![](assets/Pasted%20image%2020261210202657.png)
+
+![](assets/Pasted%20image%2020261210202832.png)
 
 #### 37. Recupere el importe total de la compra por cliente
+![](assets/Pasted%20image%2020261210202905.png)
 
-#### 38. Cuales son los clientes que no han comprado (LEFt, RIGHT, NOT IN)
+#### 38. Cuales son los clientes que no han comprado (LEFT, RIGHT, NOT IN)
+![](assets/Pasted%20image%2020261210202934.png)
+
+![](assets/Pasted%20image%2020261210202958.png)
+
+![](assets/Pasted%20image%2020261210203017.png)
 
 #### 39. Recupere las ventas por empleado de mayor a menor
 
+![](assets/Pasted%20image%2020261210203034.png)
+
 #### 40. Recupere las ventas por año
+![](assets/Pasted%20image%2020261210203105.png)
 
 #### 41. Recupere el importe total de las ventas por empleado por año
+![](assets/Pasted%20image%2020261210203234.png)
 
 #### 42. Calcule el porcentaje de ventas por empleado en 1997 (año, nombre, porcentaje)
+![](assets/Pasted%20image%2020261210203306.png)
 
 #### 43. ¿Quién es el vendedor con más ventas en el 1996?
+![](assets/Pasted%20image%2020261210203918.png)
 
 #### 44. En qué año se obtuvo el mayor total de ventas
-
+![](assets/Pasted%20image%2020261210203943.png)
 #### 45. Muestre el total de compras por cliente por año
+![](assets/Pasted%20image%2020261210205123.png)
 
 #### 46. Recupere los 5 clientes con los totales de compra más altos
+![](assets/Pasted%20image%2020261210205140.png)
 
 #### 47. Muestre los importes totales por productos
+![](assets/Pasted%20image%2020261210205210.png)
 
 #### 48. ¿Cuál es el producto más vendido?
+![](assets/Pasted%20image%2020261210205236.png)
 
 #### 49. Muestre los importes totales por categoría
-
+![](assets/Pasted%20image%2020261210205254.png)
 #### 50. Muestre los productos transportados por United Package
+![](assets/Pasted%20image%2020261210205317.png)
 
 #### 51. Muestre los productos consumidos por Mexicanos de 1996 y 1997
-
+![](assets/Pasted%20image%2020261210205424.png)
 #### 52. Muestre los empleados por región
-
+![](assets/Pasted%20image%2020261210205439.png)
 #### 53. Muestre los ingresos totales por región
+![](assets/Pasted%20image%2020261210205453.png)
 
 #### 54. Calcule el promedio de importe por orden para 1996, 1997, 1998
+![](assets/Pasted%20image%2020261210205551.png)
 
 #### 55. Muestre los productos vendidos por los empleados del sur y transportados por Speedy Express
+![](assets/Pasted%20image%2020261210205647.png)
 
 #### 56. ¿Cuántas órdenes atiende en promedio un empleado? ¿Cuántos empleados están por arriba del promedio?¿Quienes son?
+![](assets/Pasted%20image%2020261210205707.png)
 
+![](assets/Pasted%20image%2020261210205740.png)
+
+![](assets/Pasted%20image%2020261210205755.png)
 #### 57. ¿Cuántos empleados han superado el promedio de órdenes atendidas?
+![](assets/Pasted%20image%2020261210205813.png)
 
 #### 58. Calcula el precio promedio de los productos
-
+![](assets/Pasted%20image%2020261210205916.png)
 #### 59. ¿Cuáles  productos tienen un precio en un margen del 10% superior al promedio general?
+![](assets/Pasted%20image%2020261210205937.png)
 
 #### 60. Muestre las órdenes atendidas por empleados de la región norte que son transportadas por Speedy Express de clientes de USA y Alemania de la categoría Seafood
+![](assets/Pasted%20image%2020261210210016.png)
 
 #### 61. Muestre cuántos productos hay por categoría
+![](assets/Pasted%20image%2020261210210036.png)
 
 #### 62. Muestre el proveedor con más productos
-
+![](assets/Pasted%20image%2020261210210054.png)
 #### 63. Muestre el proveedor con más clientes
+![](assets/Pasted%20image%2020261210210111.png)
 
 #### 64. Muestre el total de las órdenes por el país de los cliente
+![](assets/Pasted%20image%2020261210210130.png)
 
 #### 65. Muestre el nombre de los empleados y su edad
+![](assets/Pasted%20image%2020261210210151.png)
 
 #### 66. ¿Cuántas órdenes por año de la empleada Nancy tienen un importe mayor a 50?
+![](assets/Pasted%20image%2020261210210338.png)
 
 #### 67. Muestre las categorías de los productos vendidos por Michael que tienen un importe mayor en la orden de $80
+![](assets/Pasted%20image%2020261210210353.png)
 
 #### 68. ¿Quién es el vendedor con menos ventas?
+![](assets/Pasted%20image%2020261210210422.png)
 
 #### 69. ¿Qué productos se pueden recomendar a los clientes que compran Tofu?
+![](assets/Pasted%20image%2020261210210446.png)
 
 #### 70. ¿Cuál es la probabilidad de qué el cliente que compró X , compre Y? (ML)
+![](assets/Pasted%20image%2020261210210547.png)
 
 #### 71. ¿Qué productos se pueden recomendar a los clientes que compran SeaFood?
+![](assets/Pasted%20image%2020261210210617.png)
 
 #### 72. Si un cliente compra el producto “producto mas vendido” ¿Qué otros productos compró y en qué cantidad? ¿Cual es el porcentaje de probabilidad que compré otro?
+![](assets/Pasted%20image%2020261210210700.png)
 
+![](assets/Pasted%20image%2020261210210802.png)
 #### 73. Recupere los productos que inicien con la letra ‘B’
-
+![](assets/Pasted%20image%2020261210210836.png)
 #### 74. ¿Cuál es el producto con el nombre más largo?
+![](assets/Pasted%20image%2020261210210853.png)
 
 #### 75. ¿Cuál es el vendedor con el nombre más corto?
+![](assets/Pasted%20image%2020261210210913.png)
 
 #### 76. Recupere los productos que tienen 7 letras
+![](assets/Pasted%20image%2020261210213515.png)
 
 #### 77. ¿Quién es el empleado más joven y más viejo? en el mismo script (Union, sin union)
+![](assets/Pasted%20image%2020261210213619.png)
 
+![](assets/Pasted%20image%2020261210213933.png)
 #### 78. Recupere el código postal con más órdenes de tofu
-
+![](assets/Pasted%20image%2020261210213951.png)
 #### 79. Calcule el total del importe de las ventas de 1997 por empleado
-
+![](assets/Pasted%20image%2020261210214009.png)
 #### 80. Recupere el total del importe de las ventas de 1997 de Nancy
+![](assets/Pasted%20image%2020261210214026.png)
 
 #### 81. Recupere el total del importe de las ventas de 1997 de Nancy por mes
+![](assets/Pasted%20image%2020261210214048.png)
 
 #### 82. Recupere el total del importe de las ventas de 1997 de Nancy por mes. Agregue una meta del incremento del 10% para cada mes
-
+![](assets/Pasted%20image%2020261210214106.png)
 #### 83. Recupere el total del importe de las ventas de 1998 de Nancy por mes
+![](assets/Pasted%20image%2020261210214131.png)
 
 #### 84. Recupere el total del importe de las ventas de 1997 y 1998 de Nancy por mes. Indique cuáles meses alcanzaron la meta
-
+![](assets/Pasted%20image%2020261210214208.png)
 #### 85. Agregue el campo gender en la tabla employees, e inserte los datos correspondientes
-
+![](assets/Pasted%20image%2020261210214228.png)
+![](assets/Pasted%20image%2020261210214324.png)
 #### 86. Recupere el cliente que más dinero ha gastado en cada categoría. Muestre la categoría, el cliente y el total gastado
+![](assets/Pasted%20image%2020261210214342.png)
 
 #### 87. Calcular cuánto ha vendido cada empleado en cada territorio.
-
+![](assets/Pasted%20image%2020261210214427.png)
 #### 88. Producto más vendido por región
-
+![](assets/Pasted%20image%2020261210214459.png)
 #### 89. Recupere el total del importe de las ventas de los empleados. Calcule el porcentaje de ventas. Agrupe por género ¿Quién vende más Female o Male? Calcula los porcentajes de cada uno.
+![](assets/Pasted%20image%2020261210214526.png)
+
+![](assets/Pasted%20image%2020261210214547.png)
 
 #### 90. Recupere una lista de los productos que más crecieron en ventas de 1996 en comparación con 1998. Ordene de mayor a menor en el crecimiento.
+![](assets/Pasted%20image%2020261210214617.png)
